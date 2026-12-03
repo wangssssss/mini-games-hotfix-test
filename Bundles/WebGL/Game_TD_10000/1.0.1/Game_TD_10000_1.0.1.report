@@ -1,0 +1,120 @@
+{
+    "Summary": {
+        "YooVersion": "3.0.7",
+        "UnityVersion": "2022.3.62f3c1",
+        "BuildDate": "2026/12/3 17:30:38",
+        "BuildSeconds": 1,
+        "BuildTarget": 20,
+        "BuildPipeline": "ScriptableBuildPipeline",
+        "BuildBundleType": 2,
+        "BuildPackageName": "Game_TD_10000",
+        "BuildPackageVersion": "1.0.1",
+        "BuildPackageNote": "2026/12/3 17:30:36",
+        "UniqueBundleName": false,
+        "EnableAddressable": true,
+        "SupportExtensionless": true,
+        "LocationToLower": false,
+        "IncludeAssetGuid": false,
+        "AutoCollectShaders": true,
+        "IgnoreRuleName": "YooAsset.Editor.NormalIgnoreRule",
+        "ClearBuildCacheFiles": false,
+        "UseAssetDependencyDB": true,
+        "EnableSharePackRule": true,
+        "SingleReferencedPackAlone": true,
+        "EncryptionServicesClassName": "YooAsset.Editor.EncryptionNone",
+        "ManifestProcessServicesClassName": "YooAsset.Editor.ManifestEncryptorNone",
+        "ManifestRestoreServicesClassName": "YooAsset.Editor.ManifestDecryptorNone",
+        "FileNameStyle": 0,
+        "CompressOption": 2,
+        "DisableWriteTypeTree": false,
+        "IgnoreTypeTreeChanges": false,
+        "ReplaceAssetPathWithAddress": false,
+        "WriteLinkXML": true,
+        "CacheServerHost": "",
+        "CacheServerPort": 0,
+        "BuiltinShadersBundleName": "unityshaders.bundle",
+        "MonoScriptsBundleName": "",
+        "AssetFileTotalCount": 2,
+        "MainAssetTotalCount": 1,
+        "AllBundleTotalCount": 3,
+        "AllBundleTotalSize": 92555,
+        "EncryptedBundleTotalCount": 0,
+        "EncryptedBundleTotalSize": 0
+    },
+    "AssetInfos": [
+        {
+            "Address": "Scenes/Game_10000",
+            "AssetPath": "Assets/Games/TD_10000/Content/Scenes/Game_10000.unity",
+            "AssetGuid": "feda03bbaef79fc429aa6ab491930bb3",
+            "AssetTags": [],
+            "MainBundleName": "assets_games_td_10000_content_scenes_game_10000.bundle",
+            "MainBundleSize": 47622,
+            "DependAssets": [
+                {
+                    "AssetPath": "Assets/Games/TD_10000/Content/Sprites/cc_board_center_socket.png",
+                    "AssetGUID": "f394e7a4f58f59849832f71fa1cbbace"
+                }
+            ],
+            "DependBundles": [
+                "share_assets_games_td_10000_content_sprites.bundle",
+                "unityshaders.bundle"
+            ]
+        }
+    ],
+    "BundleInfos": [
+        {
+            "BundleName": "assets_games_td_10000_content_scenes_game_10000.bundle",
+            "FileName": "580b6e2af56c8dfdaa46b5172cdc6f45.bundle",
+            "FileHash": "580b6e2af56c8dfdaa46b5172cdc6f45",
+            "FileCrc": 1546941260,
+            "FileSize": 47622,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "share_assets_games_td_10000_content_sprites.bundle",
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/Games/TD_10000/Content/Scenes/Game_10000.unity",
+                    "AssetGUID": "feda03bbaef79fc429aa6ab491930bb3"
+                }
+            ]
+        },
+        {
+            "BundleName": "share_assets_games_td_10000_content_sprites.bundle",
+            "FileName": "67eeb38d5d07877c47a97d989e32f432.bundle",
+            "FileHash": "67eeb38d5d07877c47a97d989e32f432",
+            "FileCrc": 3512942136,
+            "FileSize": 24292,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [],
+            "ReferenceBundles": [
+                "assets_games_td_10000_content_scenes_game_10000.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/Games/TD_10000/Content/Sprites/cc_board_center_socket.png",
+                    "AssetGUID": "f394e7a4f58f59849832f71fa1cbbace"
+                }
+            ]
+        },
+        {
+            "BundleName": "unityshaders.bundle",
+            "FileName": "9355a5f205ad5f50dd4955695f98b126.bundle",
+            "FileHash": "9355a5f205ad5f50dd4955695f98b126",
+            "FileCrc": 498845866,
+            "FileSize": 20641,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [],
+            "ReferenceBundles": [
+                "assets_games_td_10000_content_scenes_game_10000.bundle"
+            ],
+            "BundleContents": []
+        }
+    ],
+    "IndependentAssets": []
+}

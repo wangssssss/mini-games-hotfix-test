@@ -1,0 +1,89 @@
+{
+"Date": "2026/12/3 17:30:36",
+"UnityVersion": "2022.3.62f3c1",
+"com.unity.scriptablebuildpipeline": "1.21.25",
+"traceEvents": [
+{"name": "AssetDatabase.SaveAssets", "ph": "X", "dur": 140549.6, "tid": 1, "ts": 128, "pid": 1}
+,{"name": "SwitchToBuildPlatform", "ph": "X", "dur": 24.9999999999773, "tid": 1, "ts": 148664, "pid": 1}
+,{"name": "RebuildSpriteAtlasCache", "ph": "X", "dur": 2.00000000000955, "tid": 1, "ts": 148743, "pid": 1}
+,{"name": "BuildPlayerScripts", "ph": "X", "dur": 816652.6, "tid": 1, "ts": 148786, "pid": 1}
+,{"name": "PostScriptsCallback", "ph": "X", "dur": 3.50000000003092, "tid": 1, "ts": 965616, "pid": 1}
+,{"name": "CalculateSceneDependencyData", "ph": "X", "dur": 296668.9, "tid": 1, "ts": 965727, "pid": 1}
+,{"name": "LoadCachedData", "ph": "X", "dur": 24308, "tid": 1, "ts": 965818, "pid": 1, "args": {"0":"1 items", "1":"Time spent deserializing: 24ms", "2":"Local Cache hit count: 1"}}
+,{"name": "Read and deserialize cache info", "ph": "X", "dur": 24277.8000000001, "tid": 1, "ts": 965835, "pid": 1}
+,{"name": "Check for changed dependencies", "ph": "X", "dur": 1546.39999999995, "tid": 1, "ts": 990128, "pid": 1, "args": {"0":"Unchanged dependencies count: 1"}}
+,{"name": "Calculate Scene Dependencies", "ph": "X", "dur": 270696.2, "tid": 1, "ts": 991681, "pid": 1, "args": {"0":"feda03bbaef79fc429aa6ab491930bb3 (cached)"}}
+,{"name": "CalculateCustomDependencyData", "ph": "X", "dur": 9.90000000001601, "tid": 1, "ts": 1262622, "pid": 1}
+,{"name": "CalculateAssetDependencyData", "ph": "X", "dur": 9827.70000000005, "tid": 1, "ts": 1262774, "pid": 1}
+,{"name": "Gathering Cache Entries to Load", "ph": "X", "dur": 9672.90000000003, "tid": 1, "ts": 1262781, "pid": 1}
+,{"name": "LoadCachedData", "ph": "X", "dur": 9449.10000000004, "tid": 1, "ts": 1262848, "pid": 1, "args": {"0":"1 items", "1":"Time spent deserializing: 9ms", "2":"Local Cache hit count: 1"}}
+,{"name": "Read and deserialize cache info", "ph": "X", "dur": 9425.29999999988, "tid": 1, "ts": 1262859, "pid": 1}
+,{"name": "Check for changed dependencies", "ph": "X", "dur": 154.399999999896, "tid": 1, "ts": 1272298, "pid": 1, "args": {"0":"Unchanged dependencies count: 1"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 107.700000000023, "tid": 1, "ts": 1272469, "pid": 1, "args": {"0":"f394e7a4f58f59849832f71fa1cbbace (cached)"}}
+,{"name": "Gathering Cache Entries to Save", "ph": "X", "dur": 2.89999999995416, "tid": 1, "ts": 1272577, "pid": 1}
+,{"name": "StripUnusedSpriteSources", "ph": "X", "dur": 3.60000000000582, "tid": 1, "ts": 1272736, "pid": 1}
+,{"name": "CreateBuiltInShadersBundle", "ph": "X", "dur": 21.5999999998076, "tid": 1, "ts": 1272804, "pid": 1}
+,{"name": "PostDependencyCallback", "ph": "X", "dur": 1.20000000015352, "tid": 1, "ts": 1272886, "pid": 1}
+,{"name": "GenerateBundlePacking", "ph": "X", "dur": 283.100000000104, "tid": 1, "ts": 1272953, "pid": 1}
+,{"name": "UpdateBundleObjectLayout", "ph": "X", "dur": 204.099999999926, "tid": 1, "ts": 1273392, "pid": 1}
+,{"name": "PopulateReferencesMaps", "ph": "X", "dur": 140.4, "tid": 1, "ts": 1273396, "pid": 1}
+,{"name": "Populate Files Map", "ph": "X", "dur": 29.8000000000229, "tid": 1, "ts": 1273420, "pid": 1, "args": {"0":"Count=2"}}
+,{"name": "Populate Assets Map", "ph": "X", "dur": 16, "tid": 3531, "ts": 1273419, "pid": 1, "args": {"0":"Count=1"}}
+,{"name": "Populate Scenes Map", "ph": "X", "dur": 23.2, "tid": 3531, "ts": 1273438, "pid": 1, "args": {"0":"Count=1"}}
+,{"name": "UpdateWriteData", "ph": "X", "dur": 50.2999999998792, "tid": 1, "ts": 1273545, "pid": 1}
+,{"name": "GenerateBundleCommands", "ph": "X", "dur": 480.000000000018, "tid": 1, "ts": 1273825, "pid": 1}
+,{"name": "GenerateSubAssetPathMaps", "ph": "X", "dur": 17.3999999999523, "tid": 1, "ts": 1274410, "pid": 1}
+,{"name": "GenerateBundleMaps", "ph": "X", "dur": 93.0000000000746, "tid": 1, "ts": 1274489, "pid": 1}
+,{"name": "Temporary Map Creations", "ph": "X", "dur": 46.9000000000506, "tid": 1, "ts": 1274491, "pid": 1}
+,{"name": "Populate BuildReferenceMaps", "ph": "X", "dur": 21.3000000001102, "tid": 1, "ts": 1274538, "pid": 1}
+,{"name": "Populate BuildUsageTagSet", "ph": "X", "dur": 21.50000000006, "tid": 1, "ts": 1274560, "pid": 1}
+,{"name": "PostPackingCallback", "ph": "X", "dur": 3.79999999995562, "tid": 1, "ts": 1274692, "pid": 1}
+,{"name": "WriteSerializedFiles", "ph": "X", "dur": 13892.4999999999, "tid": 1, "ts": 1274820, "pid": 1}
+,{"name": "RunCachedOperation", "ph": "X", "dur": 13878.5, "tid": 1, "ts": 1274833, "pid": 1, "args": {"0":"Total Entries: 3, Processed: 0, Cached: 3"}}
+,{"name": "Creating Cache Entries", "ph": "X", "dur": 1544.10000000007, "tid": 1, "ts": 1274836, "pid": 1}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 895.400000000109, "tid": 1, "ts": 1274837, "pid": 1, "args": {"0":"CAB-a65d9e973e82620abba0419a1d88b587.sharedAssets"}}
+,{"name": "Gather Objects", "ph": "X", "dur": 307.700000000068, "tid": 1, "ts": 1274940, "pid": 1, "args": {"0":"CAB-a65d9e973e82620abba0419a1d88b587.sharedAssets"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 79.6000000000276, "tid": 1, "ts": 1275249, "pid": 1, "args": {"0":"CAB-a65d9e973e82620abba0419a1d88b587.sharedAssets"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 1.90000000020518, "tid": 1, "ts": 1275330, "pid": 1, "args": {"0":"CAB-a65d9e973e82620abba0419a1d88b587.sharedAssets"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 6.90000000008695, "tid": 1, "ts": 1275333, "pid": 1, "args": {"0":"CAB-a65d9e973e82620abba0419a1d88b587.sharedAssets"}}
+,{"name": "Hashing PreloadInfo", "ph": "X", "dur": 24.4999999999891, "tid": 1, "ts": 1275340, "pid": 1, "args": {"0":"CAB-a65d9e973e82620abba0419a1d88b587.sharedAssets"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 19.5000000001073, "tid": 1, "ts": 1275365, "pid": 1, "args": {"0":"CAB-a65d9e973e82620abba0419a1d88b587.sharedAssets"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 163.500000000113, "tid": 1, "ts": 1275385, "pid": 1, "args": {"0":"CAB-a65d9e973e82620abba0419a1d88b587.sharedAssets"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 393.800000000056, "tid": 1, "ts": 1275735, "pid": 1, "args": {"0":"CAB-1e357cf1d3c2d0f4d2b6bee8b803fe62"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 125.700000000052, "tid": 1, "ts": 1275760, "pid": 1, "args": {"0":"CAB-1e357cf1d3c2d0f4d2b6bee8b803fe62"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 29.1999999999462, "tid": 1, "ts": 1275889, "pid": 1, "args": {"0":"CAB-1e357cf1d3c2d0f4d2b6bee8b803fe62"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 1.70000000002801, "tid": 1, "ts": 1275919, "pid": 1, "args": {"0":"CAB-1e357cf1d3c2d0f4d2b6bee8b803fe62"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 4.59999999998217, "tid": 1, "ts": 1275921, "pid": 1, "args": {"0":"CAB-1e357cf1d3c2d0f4d2b6bee8b803fe62"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 30.2999999998974, "tid": 1, "ts": 1275926, "pid": 1, "args": {"0":"CAB-1e357cf1d3c2d0f4d2b6bee8b803fe62"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 72.8999999998905, "tid": 1, "ts": 1275957, "pid": 1, "args": {"0":"CAB-1e357cf1d3c2d0f4d2b6bee8b803fe62"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 248.399999999947, "tid": 1, "ts": 1276131, "pid": 1, "args": {"0":"CAB-e0e868e1a4508c641226989c4c20c91b"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 69.7999999999865, "tid": 1, "ts": 1276152, "pid": 1, "args": {"0":"CAB-e0e868e1a4508c641226989c4c20c91b"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 19.800000000032, "tid": 1, "ts": 1276223, "pid": 1, "args": {"0":"CAB-e0e868e1a4508c641226989c4c20c91b"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 3.79999999995562, "tid": 1, "ts": 1276243, "pid": 1, "args": {"0":"CAB-e0e868e1a4508c641226989c4c20c91b"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 3.09999999990396, "tid": 1, "ts": 1276247, "pid": 1, "args": {"0":"CAB-e0e868e1a4508c641226989c4c20c91b"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 9.69999999983884, "tid": 1, "ts": 1276251, "pid": 1, "args": {"0":"CAB-e0e868e1a4508c641226989c4c20c91b"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 46.3999999999487, "tid": 1, "ts": 1276261, "pid": 1, "args": {"0":"CAB-e0e868e1a4508c641226989c4c20c91b"}}
+,{"name": "Load Cached Data", "ph": "X", "dur": 12297.3, "tid": 1, "ts": 1276385, "pid": 1}
+,{"name": "LoadCachedData", "ph": "X", "dur": 12285.5, "tid": 1, "ts": 1276387, "pid": 1, "args": {"0":"3 items", "1":"Time spent deserializing: 12ms", "2":"Local Cache hit count: 3"}}
+,{"name": "Read and deserialize cache info", "ph": "X", "dur": 12265.0000000001, "tid": 1, "ts": 1276393, "pid": 1}
+,{"name": "Check for changed dependencies", "ph": "X", "dur": 8.49999999991269, "tid": 1, "ts": 1288673, "pid": 1, "args": {"0":"Unchanged dependencies count: 3"}}
+,{"name": "Process Entries", "ph": "X", "dur": 0.999999999976353, "tid": 1, "ts": 1288688, "pid": 1}
+,{"name": "Process Cached Entries", "ph": "X", "dur": 1.99999999995271, "tid": 1, "ts": 1288689, "pid": 1}
+,{"name": "Saving to Cache", "ph": "X", "dur": 7.00000000006185, "tid": 1, "ts": 1288701, "pid": 1}
+,{"name": "Creating Cached Infos", "ph": "X", "dur": 4.69999999995707, "tid": 1, "ts": 1288702, "pid": 1}
+,{"name": "ArchiveAndCompressBundles", "ph": "X", "dur": 7237.99999999983, "tid": 1, "ts": 1288870, "pid": 1}
+,{"name": "CreateWorkItems", "ph": "X", "dur": 29.8999999999978, "tid": 1, "ts": 1288877, "pid": 1}
+,{"name": "Creating Cache Entries", "ph": "X", "dur": 180.299999999988, "tid": 1, "ts": 1288908, "pid": 1}
+,{"name": "Load Cached Data", "ph": "X", "dur": 6277.29999999997, "tid": 1, "ts": 1289089, "pid": 1}
+,{"name": "LoadCachedData", "ph": "X", "dur": 6265.0000000001, "tid": 1, "ts": 1289090, "pid": 1, "args": {"0":"3 items", "1":"Time spent deserializing: 6ms", "2":"Local Cache hit count: 3"}}
+,{"name": "Read and deserialize cache info", "ph": "X", "dur": 6245.69999999994, "tid": 1, "ts": 1289096, "pid": 1}
+,{"name": "Check for changed dependencies", "ph": "X", "dur": 9.09999999998945, "tid": 1, "ts": 1295356, "pid": 1, "args": {"0":"Unchanged dependencies count: 3"}}
+,{"name": "CopyingCachedFiles", "ph": "X", "dur": 420.800000000099, "tid": 1, "ts": 1295491, "pid": 1}
+,{"name": "ArchiveItems", "ph": "X", "dur": 24.4999999999891, "tid": 1, "ts": 1295913, "pid": 1, "args": {"0":"Archiving 0 Bundles"}}
+,{"name": "PostArchiveProcessing", "ph": "X", "dur": 145.899999999983, "tid": 1, "ts": 1295947, "pid": 1}
+,{"name": "Copying To Cache", "ph": "X", "dur": 4.89999999990687, "tid": 1, "ts": 1296094, "pid": 1}
+,{"name": "AppendBundleHash", "ph": "X", "dur": 2.10000000015498, "tid": 1, "ts": 1296230, "pid": 1}
+,{"name": "GenerateLinkXml", "ph": "X", "dur": 955.899999999929, "tid": 1, "ts": 1296283, "pid": 1}
+,{"name": "PostWritingCallback", "ph": "X", "dur": 1.70000000002801, "tid": 1, "ts": 1297340, "pid": 1}
+]
+}
