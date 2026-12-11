@@ -2,14 +2,14 @@
     "Summary": {
         "YooVersion": "3.0.7",
         "UnityVersion": "2022.3.62f3c1",
-        "BuildDate": "2026/12/3 17:30:38",
-        "BuildSeconds": 1,
+        "BuildDate": "2026/12/11 14:17:56",
+        "BuildSeconds": 16,
         "BuildTarget": 20,
         "BuildPipeline": "ScriptableBuildPipeline",
         "BuildBundleType": 2,
-        "BuildPackageName": "Game_TD_10000",
-        "BuildPackageVersion": "1.0.1",
-        "BuildPackageNote": "2026/12/3 17:30:36",
+        "BuildPackageName": "Game_10000",
+        "BuildPackageVersion": "1.0.0",
+        "BuildPackageNote": "2026/12/11 14:17:39",
         "UniqueBundleName": false,
         "EnableAddressable": true,
         "SupportExtensionless": true,
@@ -17,7 +17,7 @@
         "IncludeAssetGuid": false,
         "AutoCollectShaders": true,
         "IgnoreRuleName": "YooAsset.Editor.NormalIgnoreRule",
-        "ClearBuildCacheFiles": false,
+        "ClearBuildCacheFiles": true,
         "UseAssetDependencyDB": true,
         "EnableSharePackRule": true,
         "SingleReferencedPackAlone": true,
@@ -37,66 +37,66 @@
         "AssetFileTotalCount": 2,
         "MainAssetTotalCount": 1,
         "AllBundleTotalCount": 3,
-        "AllBundleTotalSize": 92555,
+        "AllBundleTotalSize": 93167,
         "EncryptedBundleTotalCount": 0,
         "EncryptedBundleTotalSize": 0
     },
     "AssetInfos": [
         {
             "Address": "Scenes/Game_10000",
-            "AssetPath": "Assets/Games/TD_10000/Content/Scenes/Game_10000.unity",
+            "AssetPath": "Assets/Games/10000/Content/Scenes/Game_10000.unity",
             "AssetGuid": "feda03bbaef79fc429aa6ab491930bb3",
             "AssetTags": [],
-            "MainBundleName": "assets_games_td_10000_content_scenes_game_10000.bundle",
-            "MainBundleSize": 47622,
+            "MainBundleName": "assets_games_10000_content_scenes_game_10000.bundle",
+            "MainBundleSize": 48238,
             "DependAssets": [
                 {
-                    "AssetPath": "Assets/Games/TD_10000/Content/Sprites/cc_board_center_socket.png",
+                    "AssetPath": "Assets/Games/10000/Content/Sprites/cc_board_center_socket.png",
                     "AssetGUID": "f394e7a4f58f59849832f71fa1cbbace"
                 }
             ],
             "DependBundles": [
-                "share_assets_games_td_10000_content_sprites.bundle",
+                "share_assets_games_10000_content_sprites.bundle",
                 "unityshaders.bundle"
             ]
         }
     ],
     "BundleInfos": [
         {
-            "BundleName": "assets_games_td_10000_content_scenes_game_10000.bundle",
-            "FileName": "580b6e2af56c8dfdaa46b5172cdc6f45.bundle",
-            "FileHash": "580b6e2af56c8dfdaa46b5172cdc6f45",
-            "FileCrc": 1546941260,
-            "FileSize": 47622,
+            "BundleName": "assets_games_10000_content_scenes_game_10000.bundle",
+            "FileName": "1f0fb10717d288bba799024b8642394f.bundle",
+            "FileHash": "1f0fb10717d288bba799024b8642394f",
+            "FileCrc": 61461307,
+            "FileSize": 48238,
             "Encrypted": false,
             "Tags": [],
             "DependBundles": [
-                "share_assets_games_td_10000_content_sprites.bundle",
+                "share_assets_games_10000_content_sprites.bundle",
                 "unityshaders.bundle"
             ],
             "ReferenceBundles": [],
             "BundleContents": [
                 {
-                    "AssetPath": "Assets/Games/TD_10000/Content/Scenes/Game_10000.unity",
+                    "AssetPath": "Assets/Games/10000/Content/Scenes/Game_10000.unity",
                     "AssetGUID": "feda03bbaef79fc429aa6ab491930bb3"
                 }
             ]
         },
         {
-            "BundleName": "share_assets_games_td_10000_content_sprites.bundle",
-            "FileName": "67eeb38d5d07877c47a97d989e32f432.bundle",
-            "FileHash": "67eeb38d5d07877c47a97d989e32f432",
-            "FileCrc": 3512942136,
-            "FileSize": 24292,
+            "BundleName": "share_assets_games_10000_content_sprites.bundle",
+            "FileName": "782762c60dade371e689caa74f5d322f.bundle",
+            "FileHash": "782762c60dade371e689caa74f5d322f",
+            "FileCrc": 3348489970,
+            "FileSize": 24288,
             "Encrypted": false,
             "Tags": [],
             "DependBundles": [],
             "ReferenceBundles": [
-                "assets_games_td_10000_content_scenes_game_10000.bundle"
+                "assets_games_10000_content_scenes_game_10000.bundle"
             ],
             "BundleContents": [
                 {
-                    "AssetPath": "Assets/Games/TD_10000/Content/Sprites/cc_board_center_socket.png",
+                    "AssetPath": "Assets/Games/10000/Content/Sprites/cc_board_center_socket.png",
                     "AssetGUID": "f394e7a4f58f59849832f71fa1cbbace"
                 }
             ]
@@ -111,7 +111,7 @@
             "Tags": [],
             "DependBundles": [],
             "ReferenceBundles": [
-                "assets_games_td_10000_content_scenes_game_10000.bundle"
+                "assets_games_10000_content_scenes_game_10000.bundle"
             ],
             "BundleContents": []
         }
