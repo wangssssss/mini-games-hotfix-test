@@ -1,0 +1,31 @@
+{
+    "packageName": "Game_10000",
+    "version": "1.0.3",
+    "files": [
+        {
+            "name": "29350db922c3f4d56810d2263b75f6b2.bundle",
+            "sha256": "4f50a690199f2d3242f5a079034fea855894e72e49d037831092d1976ee29020",
+            "size": 1519
+        },
+        {
+            "name": "b77b20c32f6254e9b9147d5ce26c97ba.bundle",
+            "sha256": "de8c8e7b7144ec8668e2ccf733365a90ba5bec8067b3497010ca48c0e5ea1269",
+            "size": 3785
+        },
+        {
+            "name": "b4848bd2bbec00dc14149158b084e1f6.bundle",
+            "sha256": "08011fcc88f6698b3a2cd07bb2bd2e420010c18cab61cc61bd5835df284f15fc",
+            "size": 48353
+        },
+        {
+            "name": "a22df69db748e6bd1d00c4772a4cd030.bundle",
+            "sha256": "d5e4d84263b440b06764a1f22061ce70231376e4192f2c62ff17e61019af8973",
+            "size": 24280
+        },
+        {
+            "name": "9355a5f205ad5f50dd4955695f98b126.bundle",
+            "sha256": "ca04422beb35d412114ac52e2c4f55204ad22cbf53d8402e0e095adebcddb804",
+            "size": 20641
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "schemaVersion": 1,
+    "platform": "WebGL",
+    "publishTime": "2026-12-13T14:40:27Z",
+    "games": [
+        {
+            "gameId": "10000",
+            "packageName": "Game_10000",
+            "appVersion": "1.0.0",
+            "baseBuildId": "webgl-10000-5829a00f7a",
+            "version": "1.0.4",
+            "codeVersion": "1.0.4",
+            "resourceVersion": "1.0.4",
+            "revision": 5,
+            "totalSize": 100539,
+            "contentSha256": "69f0d1e9d290879b9056634c65c24bbc1ff42d364bd86866bf0bb2989dd00482",
+            "manifestFile": "Game_10000_1.0.4.bytes",
+            "manifestSha256": "be37df28a31012100ba71746befbd9e2bef0dda6f80bcf71f98ba259b40d90c1",
+            "codeSha256": "7d67be477fd8ecf032100db5c4072ffc4e8e78187e99ac7daa741f3e8bd1e965",
+            "updateDesc": "第一次本地热更新测试",
+            "forceUpdate": true
+        }
+    ]
+}
