@@ -1,15 +1,15 @@
 {
     "Summary": {
-        "YooVersion": "3.0.7",
+        "YooVersion": "3.0.7-tengda.1",
         "UnityVersion": "2022.3.62f3c1",
-        "BuildDate": "2026/12/11 14:17:56",
-        "BuildSeconds": 16,
+        "BuildDate": "2026/12/13 16:07:41",
+        "BuildSeconds": 17,
         "BuildTarget": 20,
         "BuildPipeline": "ScriptableBuildPipeline",
         "BuildBundleType": 2,
         "BuildPackageName": "Game_10000",
         "BuildPackageVersion": "1.0.0",
-        "BuildPackageNote": "2026/12/11 14:17:39",
+        "BuildPackageNote": "2026/12/13 16:07:24",
         "UniqueBundleName": false,
         "EnableAddressable": true,
         "SupportExtensionless": true,
@@ -17,13 +17,13 @@
         "IncludeAssetGuid": false,
         "AutoCollectShaders": true,
         "IgnoreRuleName": "YooAsset.Editor.NormalIgnoreRule",
-        "ClearBuildCacheFiles": true,
+        "ClearBuildCacheFiles": false,
         "UseAssetDependencyDB": true,
         "EnableSharePackRule": true,
         "SingleReferencedPackAlone": true,
-        "EncryptionServicesClassName": "YooAsset.Editor.EncryptionNone",
-        "ManifestProcessServicesClassName": "YooAsset.Editor.ManifestEncryptorNone",
-        "ManifestRestoreServicesClassName": "YooAsset.Editor.ManifestDecryptorNone",
+        "EncryptionServicesClassName": "null",
+        "ManifestProcessServicesClassName": "null",
+        "ManifestRestoreServicesClassName": "null",
         "FileNameStyle": 0,
         "CompressOption": 2,
         "DisableWriteTypeTree": false,
@@ -34,10 +34,10 @@
         "CacheServerPort": 0,
         "BuiltinShadersBundleName": "unityshaders.bundle",
         "MonoScriptsBundleName": "",
-        "AssetFileTotalCount": 2,
-        "MainAssetTotalCount": 1,
-        "AllBundleTotalCount": 3,
-        "AllBundleTotalSize": 93167,
+        "AssetFileTotalCount": 7,
+        "MainAssetTotalCount": 6,
+        "AllBundleTotalCount": 8,
+        "AllBundleTotalSize": 1035342,
         "EncryptedBundleTotalCount": 0,
         "EncryptedBundleTotalSize": 0
     },
@@ -59,6 +59,56 @@
                 "share_assets_games_10000_content_sprites.bundle",
                 "unityshaders.bundle"
             ]
+        },
+        {
+            "Address": "Code/AOT/mscorlib",
+            "AssetPath": "Assets/Games/10000/HotUpdateDlls/AOT/mscorlib.dll.bytes",
+            "AssetGuid": "30dfef90d216ebd42a15b9ad1fc9a6b7",
+            "AssetTags": [],
+            "MainBundleName": "assets_games_10000_hotupdatedlls_aot_mscorlib_dll.bundle",
+            "MainBundleSize": 794834,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "Code/AOT/System.Core",
+            "AssetPath": "Assets/Games/10000/HotUpdateDlls/AOT/System.Core.dll.bytes",
+            "AssetGuid": "4e9f2d4e97439be418a109be3dc2a523",
+            "AssetTags": [],
+            "MainBundleName": "assets_games_10000_hotupdatedlls_aot_system_core_dll.bundle",
+            "MainBundleSize": 32951,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "Code/AOT/System",
+            "AssetPath": "Assets/Games/10000/HotUpdateDlls/AOT/System.dll.bytes",
+            "AssetGuid": "4c408b1ee1d9d924b8dd4b0a1e8d274f",
+            "AssetTags": [],
+            "MainBundleName": "assets_games_10000_hotupdatedlls_aot_system_dll.bundle",
+            "MainBundleSize": 108813,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "Code/Manifest",
+            "AssetPath": "Assets/Games/10000/HotUpdateDlls/CodeManifest.json",
+            "AssetGuid": "df0b23a80ac5fc74798a6a74322e79ef",
+            "AssetTags": [],
+            "MainBundleName": "assets_games_10000_hotupdatedlls_codemanifest.bundle",
+            "MainBundleSize": 1781,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "Code/GameAssembly",
+            "AssetPath": "Assets/Games/10000/HotUpdateDlls/MG.Game.Game_10000.dll.bytes",
+            "AssetGuid": "bd5c624a8868b3e4d8cd7f6c49e62cd7",
+            "AssetTags": [],
+            "MainBundleName": "assets_games_10000_hotupdatedlls_mg_game_game_10000_dll.bundle",
+            "MainBundleSize": 3796,
+            "DependAssets": [],
+            "DependBundles": []
         }
     ],
     "BundleInfos": [
@@ -79,6 +129,91 @@
                 {
                     "AssetPath": "Assets/Games/10000/Content/Scenes/Game_10000.unity",
                     "AssetGUID": "feda03bbaef79fc429aa6ab491930bb3"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_games_10000_hotupdatedlls_aot_mscorlib_dll.bundle",
+            "FileName": "4a564209dc5ce84c682800e889ff5e79.bundle",
+            "FileHash": "4a564209dc5ce84c682800e889ff5e79",
+            "FileCrc": 3101391055,
+            "FileSize": 794834,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/Games/10000/HotUpdateDlls/AOT/mscorlib.dll.bytes",
+                    "AssetGUID": "30dfef90d216ebd42a15b9ad1fc9a6b7"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_games_10000_hotupdatedlls_aot_system_core_dll.bundle",
+            "FileName": "efaa7921d59228cb3b41805a2ac0dbb6.bundle",
+            "FileHash": "efaa7921d59228cb3b41805a2ac0dbb6",
+            "FileCrc": 1381380882,
+            "FileSize": 32951,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/Games/10000/HotUpdateDlls/AOT/System.Core.dll.bytes",
+                    "AssetGUID": "4e9f2d4e97439be418a109be3dc2a523"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_games_10000_hotupdatedlls_aot_system_dll.bundle",
+            "FileName": "9cbe656987f66b21bdbe5bd669a3c6e0.bundle",
+            "FileHash": "9cbe656987f66b21bdbe5bd669a3c6e0",
+            "FileCrc": 2965213590,
+            "FileSize": 108813,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/Games/10000/HotUpdateDlls/AOT/System.dll.bytes",
+                    "AssetGUID": "4c408b1ee1d9d924b8dd4b0a1e8d274f"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_games_10000_hotupdatedlls_codemanifest.bundle",
+            "FileName": "8cbda6f7f67dea153258d229f879963e.bundle",
+            "FileHash": "8cbda6f7f67dea153258d229f879963e",
+            "FileCrc": 3403377179,
+            "FileSize": 1781,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/Games/10000/HotUpdateDlls/CodeManifest.json",
+                    "AssetGUID": "df0b23a80ac5fc74798a6a74322e79ef"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_games_10000_hotupdatedlls_mg_game_game_10000_dll.bundle",
+            "FileName": "690f9fa433917c41442c836812293443.bundle",
+            "FileHash": "690f9fa433917c41442c836812293443",
+            "FileCrc": 3623889045,
+            "FileSize": 3796,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/Games/10000/HotUpdateDlls/MG.Game.Game_10000.dll.bytes",
+                    "AssetGUID": "bd5c624a8868b3e4d8cd7f6c49e62cd7"
                 }
             ]
         },
