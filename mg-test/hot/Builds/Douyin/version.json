@@ -1,21 +1,21 @@
 {
     "schemaVersion": 1,
     "platform": "Douyin",
-    "publishTime": "2026-12-15T09:48:42Z",
+    "publishTime": "2026-12-15T11:12:53Z",
     "games": [
         {
             "gameId": "10000",
             "packageName": "Game_10000",
             "appVersion": "1.0.0",
-            "baseBuildId": "douyin-10000-4423f6c1d5",
+            "baseBuildId": "douyin-10000-19751c5433",
             "version": "1.0.0",
             "codeVersion": "1.0.0",
             "resourceVersion": "1.0.0",
             "revision": 1,
-            "totalSize": 994432,
-            "contentSha256": "1591ac4da5b93e1d49ce4e8a2defef129479b645576e02dccebb3116fef91406",
+            "totalSize": 1008493,
+            "contentSha256": "462d298f8ebf289e05c10b9d5c2f12acb65b53870ee3ebbdfaef2c26a69b6d91",
             "manifestFile": "Game_10000_1.0.0.bytes",
-            "manifestSha256": "3fa5aea8ca451d01135c75967280f71e1e9b84b99e8ce0068d0533c6f82ad372",
+            "manifestSha256": "eafbc01cfda316188d6a9ce70c17d6af0d119b09f7689a090e9dd1a44a892d63",
             "codeSha256": "e49b611471af840cabc9639daaa3e51b33e96ae721b177e97fdc07aa9b9f4b26",
             "updateDesc": "首次完整热更新测试",
             "forceUpdate": false
