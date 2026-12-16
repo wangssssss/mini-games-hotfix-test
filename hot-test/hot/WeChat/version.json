@@ -1,0 +1,24 @@
+{
+    "schemaVersion": 1,
+    "platform": "WeChat",
+    "publishTime": "2026-12-16T08:13:17Z",
+    "games": [
+        {
+            "gameId": "10000",
+            "packageName": "Game_10000",
+            "appVersion": "1.0.0",
+            "baseBuildId": "wechat-10000-adf66586fc",
+            "version": "1.0.0",
+            "codeVersion": "1.0.0",
+            "resourceVersion": "1.0.0",
+            "revision": 1,
+            "totalSize": 1078269,
+            "contentSha256": "a0333b66c1fdc428b860dd0da4e380205b4dd96a6c04330364d7c03f7f51f9c4",
+            "manifestFile": "Game_10000_1.0.0.bytes",
+            "manifestSha256": "131bb0d8de7305e01ae16bce3ee1b4f67bc3021e6b45ff4d1b57990a5caec25c",
+            "codeSha256": "43a9c5d42e89f7803fe7790a9202ff9dfe8af3d89a7327afa7a3b8b7377d1a32",
+            "updateDesc": "微信首包",
+            "forceUpdate": false
+        }
+    ]
+}
