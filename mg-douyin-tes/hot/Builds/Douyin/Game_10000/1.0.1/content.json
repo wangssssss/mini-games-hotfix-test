@@ -1,0 +1,51 @@
+{
+    "packageName": "Game_10000",
+    "version": "1.0.1",
+    "files": [
+        {
+            "name": "07ee4ff8cced8697c00d3d92a6a3dc31.bundle",
+            "sha256": "55b1c76856bf3913b552ce1d5d805522cd23af2fa9e8d0ef8d9a2aca3a10542f",
+            "size": 42078
+        },
+        {
+            "name": "38ac738ca74611ccc9db05e96417a804.bundle",
+            "sha256": "79974060c113ca161663b6db8984c99727b5321eb7fcedba66ffc01ac4685c06",
+            "size": 710728
+        },
+        {
+            "name": "cea7f0a62b4a9ba19c6703098f254dda.bundle",
+            "sha256": "994624c824b3c90a8d957a93fd8abff6b98f3c7eaea632ba3625bf00a7004088",
+            "size": 141146
+        },
+        {
+            "name": "1f6f0d53600330b39a7ffc255e1230ca.bundle",
+            "sha256": "f480e318053ca191bd889fea2a7126c3b5413eda6d9b80095f2464648b42d76b",
+            "size": 1787
+        },
+        {
+            "name": "77c38f7c93843bdd153f96a848b6f191.bundle",
+            "sha256": "e6db62d3e6bbf22af3794b2561f760c22a2e17b67a21cf87602f8b25fbc3df35",
+            "size": 6902
+        },
+        {
+            "name": "e05765c3d5eab68db19f0a154aee05db.bundle",
+            "sha256": "2e71f5f672cf15579aaef69abfd99cf8a72a9f23f02aadbd55bbf8b07b4c6efd",
+            "size": 49670
+        },
+        {
+            "name": "706c4640f1d98906a978d4a5f3c6c790.bundle",
+            "sha256": "c507abbe6371fc94ac666bf0e1ceb1f2c4415209f99ceb9d3aeacd6c25e2947b",
+            "size": 6053
+        },
+        {
+            "name": "a59f703baff0ae206d9b797776d0a063.bundle",
+            "sha256": "7793f4985326881f63524f8822a5ea180e086a363f802d7152485f33bb7b2fe8",
+            "size": 24286
+        },
+        {
+            "name": "9355a5f205ad5f50dd4955695f98b126.bundle",
+            "sha256": "ca04422beb35d412114ac52e2c4f55204ad22cbf53d8402e0e095adebcddb804",
+            "size": 20641
+        }
+    ]
+}
